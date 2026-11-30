@@ -108,7 +108,7 @@ for(let day=1;day<=24;day++){
     document.getElementById("modalTitle").textContent=`Türchen ${day} 🎄`;
     document.getElementById("message").textContent=messages[day-1] || "Viel Spaß mit deinem heutigen Bauabschnitt!";
     const link=document.getElementById("pdfLink");
-    link.href=`anleitung/tag-${String(day).padStart(2,"0")}.pdf`;
+    link.href=`tag-${String(day).padStart(2,"0")}.pdf`;
     link.textContent=day===24?"🎁 Letzte Bauanleitung öffnen (PDF)":"🎁 Bauanleitung öffnen (PDF)";
     document.getElementById("modal").classList.add("open");
   });
